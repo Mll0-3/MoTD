@@ -1,0 +1,6 @@
+matplotlib==3.11.1
+numpy==2.5.1
+tokenizers==0.23.1
+torch==2.12.1+cu132
+tqdm==4.67.3
+transformers==5.3.0
